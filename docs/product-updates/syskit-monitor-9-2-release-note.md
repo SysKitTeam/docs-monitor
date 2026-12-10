@@ -7,7 +7,7 @@ description: Syskit Monitor 9.2.0 is a security release for the web console. Lea
 
 Syskit Monitor 9.2.0 is a security release. It tightens access control in the Syskit Monitor web console and blocks requests that don't come from the web console itself.
 
-If you use the web console, upgrade to 9.2.0 and install the December 2026 .NET Framework security update as soon as possible. The .NET update fixes CVE-2026-142748, a vulnerability in Microsoft .NET Framework that affects every server hosting the web console. Upgrading Syskit Monitor alone doesn't fix it. For details, see [Action Required](#action-required) below.
+If you use the web console, upgrade to 9.2.0 and install the December 2026 .NET Framework security update as soon as possible. The .NET update fixes CVE-2026-142748, a vulnerability in Microsoft .NET Framework that affects every server hosting the web console. Upgrading Syskit Monitor alone doesn't fix it. For details, see [Action Required](#action-required-cve-2026-142748-net-framework) below.
 
 [Click here to download the new release.](https://www.syskit.com/products/monitor/download)
 
@@ -24,7 +24,7 @@ Release date: Dec 10, 2026
 
 These changes don't affect how you use the web console. Administrators can use it as before.
 
-## Action Required: CVE-2026-142748 (.NET Framework) {#action-required}
+## Action Required: CVE-2026-142748 (.NET Framework)
 
 CVE-2026-142748 is a critical vulnerability in ASP.NET on Microsoft .NET Framework 3.5 and 4.6.2 to 4.8.1. The Syskit Monitor web console is an ASP.NET application, so servers hosting it are affected.
 
