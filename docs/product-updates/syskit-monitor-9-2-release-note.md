@@ -1,18 +1,18 @@
 ---
 sidebar_position: 1
-description: This article describes the security improvements delivered in Syskit Monitor 9.2.0 and the .NET Framework update that web console customers need to install for CVE-2026-142748.
+description: Syskit Monitor 9.2.0 is a security release for the web console. Learn what changed and how to protect the web console from CVE-2026-142748.
 ---
 
 # Syskit Monitor 9.2.0 - Release Note
 
-We have shipped Syskit Monitor 9.2.0. It's a security release that hardens the Syskit Monitor web console. It also comes with guidance on CVE-2026-142748, a Microsoft .NET Framework vulnerability that affects servers hosting the web console.
+Syskit Monitor 9.2.0 is a security release. It tightens access control in the Syskit Monitor web console and blocks requests that don't come from the web console itself.
 
-We recommend that all customers who use the **Syskit Monitor web console** upgrade to 9.2.0 and install the December 2026 .NET Framework security update as soon as possible.
+If you use the web console, upgrade to 9.2.0 and install the December 2026 .NET Framework security update as soon as possible. The .NET update fixes CVE-2026-142748, a vulnerability in Microsoft .NET Framework that affects every server hosting the web console. Upgrading Syskit Monitor alone doesn't fix it. For details, see [Action Required](#action-required) below.
 
 [Click here to download the new release.](https://www.syskit.com/products/monitor/download)
 
 Product version: 9.2.0  
-Build number: TBD  
+Build number: 2202  
 Database version: 9.0.0
 
 Release date: Dec 10, 2026
@@ -24,7 +24,7 @@ Release date: Dec 10, 2026
 
 These changes don't affect how you use the web console. Administrators can use it as before.
 
-## Action Required: CVE-2026-142748 (.NET Framework)
+## Action Required: CVE-2026-142748 (.NET Framework) {#action-required}
 
 CVE-2026-142748 is a critical vulnerability in ASP.NET on Microsoft .NET Framework 3.5 and 4.6.2 to 4.8.1. The Syskit Monitor web console is an ASP.NET application, so servers hosting it are affected.
 
