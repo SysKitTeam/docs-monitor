@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 3
 description: This article describes all the new features, the improvements, and the bug fixes delivered in Syskit Monitor 9.
 ---
 
