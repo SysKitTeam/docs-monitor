@@ -1,5 +1,5 @@
 ---
-sidebar_position: 5
+sidebar_position: 6
 description: This article describes all new features, improvements and bug fixes delivered in Syskit 2016 R2 – 8.2.0.
 ---
 

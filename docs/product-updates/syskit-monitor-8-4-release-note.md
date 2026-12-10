@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 description: This article describes a couple of improvements and bug fixes delivered in Syskit Monitor – 8.4.0.
 ---
 
