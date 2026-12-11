@@ -22,7 +22,7 @@ Release date: Dec 10, 2026
 * **Stricter access control in the web console.** Administrative actions and endpoints in the web console now require the Administrator role.
 * **Protection against cross-site requests.** The web console now rejects requests that don't come from the web console itself.
 
-These issues affect the web console in Syskit Monitor 9.0.0 to 9.1.0. They are fixed in 9.2.0.
+These issues affect the web console in Syskit Monitor 9.1.0 and earlier. They are fixed in 9.2.0.
 
 These changes don't affect how you use the web console. Administrators can use it as before.
 
