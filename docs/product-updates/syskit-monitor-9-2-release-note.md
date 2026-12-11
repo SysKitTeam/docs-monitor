@@ -22,6 +22,8 @@ Release date: Dec 10, 2026
 * **Stricter access control in the web console.** Administrative actions and endpoints in the web console now require the Administrator role.
 * **Protection against cross-site requests.** The web console now rejects requests that don't come from the web console itself.
 
+These issues affect the web console in Syskit Monitor 9.1.0 and earlier. They are fixed in 9.2.0.
+
 These changes don't affect how you use the web console. Administrators can use it as before.
 
 ## Action Required: CVE-2026-142748 (.NET Framework)
@@ -78,7 +80,9 @@ After patching, open the web console, load a report, and make sure the **SysKitM
 * Allow access to the web console only from your admin network, using a Windows Firewall or network firewall rule for the web console port.
 * Or stop the Syskit Monitor website in IIS until the update is installed. The desktop application and data collection keep working.
 
-If you have questions or need help, contact Syskit support.
+### Check for signs of compromise
+
+Microsoft reports that CVE-2026-142748 is being actively exploited. If the web console was reachable before you installed the update, check process creation or EDR logs for `cmd.exe` or `powershell.exe` started by `w3wp.exe`, and the IIS logs of the Syskit Monitor site for unusual requests. If you find anything, involve your security team.
 
 ### References
 
