@@ -84,8 +84,6 @@ After patching, open the web console, load a report, and make sure the **SysKitM
 
 Microsoft reports that CVE-2026-142748 is being actively exploited. If the web console was reachable before you installed the update, check process creation or EDR logs for `cmd.exe` or `powershell.exe` started by `w3wp.exe`, and the IIS logs of the Syskit Monitor site for unusual requests. If you find anything, involve your security team and contact Syskit support.
 
-If you have questions or need help, contact Syskit support.
-
 ### References
 
 * Microsoft Security Update Guide: [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748)
